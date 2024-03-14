@@ -125,6 +125,42 @@ push again
    docker push YOUR-USER-NAME/naam
 
 
+
+
+
+# CMS
+Content management system.
+Niet technische mensen kunnen hierdoor de site onderhouden.
+Waarom cms?
+minder bugs.
+wereld is testpubliek.
+gemakkelijk/vlug op te zetten.
+gebruiker kan zelf aanpassingen doen
+
+
+## SEO
+search engine optimisation
+metadata en omschrijvingen
+xml sitemap 
+gemakkelijk inhoud toe te voegen 
+
+
+XML sitemap
+structuur zodat browser weet waar hij moet zijn.
+
+
+
+## CMS types
+WCMS
+CCMS
+ECM
+DAM
+DMS
+
+
+
+
+
          
 
 
