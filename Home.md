@@ -124,7 +124,7 @@ rename
 push again 
    docker push YOUR-USER-NAME/naam
 
-
+https://www.youtube.com/watch?v=rIrNIzy6U_g&t=20s&ab_channel=Fireship
 
 
 
@@ -147,6 +147,13 @@ gemakkelijk inhoud toe te voegen
 
 XML sitemap
 structuur zodat browser weet waar hij moet zijn.
+
+# Set up drupal with msql database using docker
+docker run --name some-mysql -e MYSQL_ROOT_PASSWORD=my-secret-pw -d mysql:latest
+
+docker run -d --name drupalcontainer -p 8080:80 --link test-mysql -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=my-secret_pw drupal:latest
+
+bij de setup de sql container als host zetten
 
 
 
