@@ -30,5 +30,35 @@ Meer datatypes die je kunt gebruiken t.o.v. JSON
 Het is geschreven door mongoDB om een brug te vormen tussen de voordelen en de nadelen van JSON. Het wordt intern opgeslagen als BSON maar de gebruiker kan het noteren als JSON.
 
 ## Data modeling 
+Data modeling gaat kijken wat de beste manier is om je data te organiseren, ga je veel data in 1 document zetten of ga je opsplitsen, dit hangt af van verschillende zaken , het kan langzamer gaan als je lange queries moet schrijven, maar door te veel samen te zetten ga je veel duplicate data krijgen.
+
+## embedded documents
+Waar je een ander document in een document gebruikt vb de nummerplaat embedden in car document.
+
+## References
+Link tussen data zodat we ze in verschillende documenten kunnen gebruiken door hun relatie.Zoals in een relationele db daarom heet het ook normalized data model.
+
+
+
+### MongoDB shell
+## mongosh
+
+show dbs =toont alle dbs
+use <db> = ga naar de db die je wilt gebruiken 
+db = kijk in welke db je bezig bent
+db.<collection>.find()= zoekt in een collectie in een db
+it= meer/volgende resultaten
+db.<collection>.find({"key":"value"})
+db.<collection>.find( { <field>: { $gt: <value> } } ) ook met lt lte en gte
+db.listingsAndReviews.find().sort({name:1};sorteert op naam asc voor desc -1
+db.listingsAndReviews.find({},{address: 1,grades: 1});toont adress en grades en ook id
+db.listingsAndReviews.find({},{address: 0,grades: 0});toont adress en grades niet 
+
+.count() telt het aantal documenten die aan de q voldoen
+.limit() stelt een limiet in van het aantal resultaten
+$exists geeft alleen reslutaten die overeenkomen met een bepaald veld
+$ne kijkt of een veld niet gelijk is aan
+$and $or voor and en or operaties
+db.books.find({ genres: ["young adult", "fantasy", "adventure"] })geeft de boeken die aan de array voldoen.
 
 
