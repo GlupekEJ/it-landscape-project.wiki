@@ -43,22 +43,32 @@ Link tussen data zodat we ze in verschillende documenten kunnen gebruiken door h
 ### MongoDB shell
 ## mongosh
 
-show dbs =toont alle dbs
-use <db> = ga naar de db die je wilt gebruiken 
-db = kijk in welke db je bezig bent
-db.<collection>.find()= zoekt in een collectie in een db
-it= meer/volgende resultaten
-db.<collection>.find({"key":"value"})
-db.<collection>.find( { <field>: { $gt: <value> } } ) ook met lt lte en gte
-db.listingsAndReviews.find().sort({name:1};sorteert op naam asc voor desc -1
-db.listingsAndReviews.find({},{address: 1,grades: 1});toont adress en grades en ook id
-db.listingsAndReviews.find({},{address: 0,grades: 0});toont adress en grades niet 
+* show dbs =toont alle dbs
+* use <db> = ga naar de db die je wilt gebruiken 
+* db = kijk in welke db je bezig bent
+* db.<collection>.find()= zoekt in een collectie in een db
+* it= meer/volgende resultaten
+* db.<collection>.find({"key":"value"})
+* db.<collection>.find( { <field>: { $gt: <value> } } ) ook met lt lte en gte
+* db.listingsAndReviews.find().sort({name:1};sorteert op naam asc voor desc -1
+* db.listingsAndReviews.find({},{address: 1,grades: 1});toont adress en grades en ook id
+* db.listingsAndReviews.find({},{address: 0,grades: 0});toont adress en grades niet 
 
-.count() telt het aantal documenten die aan de q voldoen
-.limit() stelt een limiet in van het aantal resultaten
-$exists geeft alleen reslutaten die overeenkomen met een bepaald veld
-$ne kijkt of een veld niet gelijk is aan
-$and $or voor and en or operaties
-db.books.find({ genres: ["young adult", "fantasy", "adventure"] })geeft de boeken die aan de array voldoen.
+* .count() telt het aantal documenten die aan de q voldoen
+* .limit() stelt een limiet in van het aantal resultaten
+* $exists geeft alleen reslutaten die overeenkomen met een bepaald veld
+* $ne kijkt of een veld niet gelijk is aan
+* $and $or voor and en or operaties
+* db.books.find({ genres: ["young adult", "fantasy", "adventure"] })geeft de boeken die aan de array voldoen.
+* db.listingsAndReviews.find({michelin_stars:{$all:[2018,2019]}});geeft een match voor die dat 2michelin sterren hebben of meer, dus het geeft een resultaat dat matched met wat in de array zit maar andere dingen niet uitsluit. db.<collection>.find({ <field>: { $all: [ <value1>, <value2>, … ] } })
+* db.<collection>.find({ <field>: { <operator>: <value> } }) 
+* db.<collection>.find({ <field>: { <operator>: <value>, <operator2>: <value2>, … } }) geeft lijst met alle waar ze aan voorwaarde 1 of 2 voldoen
+* db.<collection>.find({ <field>: { $elemMatch: { <operator>: <value>, <operator2>: <value2>, ... } } }) geeft ten minste resultaat waar het voldoet aan de 2waarden
+* db.<collection>.find({ <parent field>: { <embedded document field>: <value>, <embedded document field2>: <value2>, ... } } ) zoekt naar exacte match in embedded document
+* db.listingsAndReviews.find({ "grades.grade": "C" }) als we zoeken voor match met 1 embedded field
+* $size  zoekt een match met een array die de gegeven aantal elementen heeft
+$in waar het in een array voorkomt en $nin waar het niet voorkomt
+
+
 
 
