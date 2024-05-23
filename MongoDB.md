@@ -63,6 +63,9 @@ Link tussen data zodat we ze in verschillende documenten kunnen gebruiken door h
 * db.listingsAndReviews.find({michelin_stars:{$all:[2018,2019]}});geeft een match voor die dat 2michelin sterren hebben of meer, dus het geeft een resultaat dat matched met wat in de array zit maar andere dingen niet uitsluit. db.<collection>.find({ <field>: { $all: [ <value1>, <value2>, … ] } })
 * db.<collection>.find({ <field>: { <operator>: <value> } }) 
 * db.<collection>.find({ <field>: { <operator>: <value>, <operator2>: <value2>, … } }) geeft lijst met alle waar ze aan voorwaarde 1 of 2 voldoen
+
+* db.<collection>.find({ <filter_field>: { $elemMatch: { <array_field>: <value> }}}) 
+
 * db.<collection>.find({ <field>: { $elemMatch: { <operator>: <value>, <operator2>: <value2>, ... } } }) geeft ten minste resultaat waar het voldoet aan de 2waarden
 * db.<collection>.find({ <parent field>: { <embedded document field>: <value>, <embedded document field2>: <value2>, ... } } ) zoekt naar exacte match in embedded document
 * db.listingsAndReviews.find({ "grades.grade": "C" }) als we zoeken voor match met 1 embedded field
