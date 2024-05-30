@@ -1,6 +1,6 @@
 # Wat is MongoDB
 
-MongoDB is een database systeem waarbij data wordt opgeslagen op de document model wijze. Dit wilt zeggen dat je data vooral wordt opgeslagen in documenten in een collectie. De structuur is meestal JSON maar BSON en YAML worden ook gebruikt.
+MongoDB is een no-sql database systeem waarbij data wordt opgeslagen op de document model wijze. Dit wilt zeggen dat je data vooral wordt opgeslagen in documenten in een collectie. De structuur is meestal JSON maar BSON en YAML worden ook gebruikt.
 Als we verschillende mensen moeten bijhouden dan hebben die allemaal hun eigen document waarin ze worden opgeslagen. Ze moeten niet de zelfde velden hebben, zelfs niet in de zelfde collectie.
 
 MongoDB biedt apps een heel flexibele en schaalbare databases aan. Hierdoor kun je de db snel aanpassen en krijg je geen problemen als je db groeit.
