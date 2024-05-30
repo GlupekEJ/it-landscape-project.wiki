@@ -1,4 +1,5 @@
-Welcome to the it-landscape-project wiki!
+# Welcome to the it-landscape-project wiki!
+##  Wat is docker
 Docker is een computerprogramma om het bestandssysteem van de computer te virtualiseren. Docker wordt gebruikt om softwarepakketten uit te voeren die 'containers' worden genoemd.
 
 Docker image
