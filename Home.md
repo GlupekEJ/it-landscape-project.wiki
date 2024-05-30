@@ -1,8 +1,10 @@
 # Welcome to the it-landscape-project wiki!
 ##  Wat is docker
-Docker is een computerprogramma om het bestandssysteem van de computer te virtualiseren. Docker wordt gebruikt om softwarepakketten uit te voeren die 'containers' worden genoemd.
+Docker is een computerprogramma waarmee je heel vlug applicaties kunt bouwen, testen en deployen.
+Het is makkelijk schaalbaar en heel betrouwbaar.
+ Docker wordt gebruikt om softwarepakketten uit te voeren die 'containers' worden genoemd.
 
-Docker image
+## Docker image
 Een Docker image is een uitvoerbaar pakket software dat alle broncode, dependencies en tools bevat die nodig zijn om een applicatie te draaien. Images zijn alleen-lezen templates die instructies geven voor het maken van een container.
 
 Je kunt Docker images beter begrijpen door ze te zien als blauwdrukken. Ze bevatten snapshots van wat een container zal bevatten als hij draait.
@@ -11,7 +13,7 @@ In een image zijn er meerdere gestapelde lagen. Als je bijvoorbeeld een webserve
 
 Bij het maken van een Docker image kun je het beste de meest variabele lagen hoger in de stack plaatsen. Als je dan een verandering moet aanbrengen, hoef je niet de hele image opnieuw te bouwen.
 
-Docker container
+## Docker container
 Zoals we eerder bespraken, zijn containers vitale onderdelen van Docker. Eenvoudig gezegd is een Docker container een geïsoleerde ruimte voor een applicatie om te draaien zonder de rest van het systeem te beïnvloeden. Deze eenheid van software verpakt alle code en dependencies, zodat die gemakkelijk van de ene applicatie naar de andere kan worden overgezet.
 
 Hier zijn enkele voordelen van het gebruik van Docker containers:
@@ -21,7 +23,7 @@ Lichtgewicht: Omdat containers de kernel van het OS delen, heb je niet voor elke
 Veilig: In tegenstelling tot VM’s isoleren containers applicaties, waardoor ze [veiliger](https://kinsta.com/nl/blog/website-beveiligingscheck/) zijn. Met Docker hebben je containers standaard isolatiemogelijkheden.
 Uiteindelijk bieden Docker containers meer voordelen dan VM’s. Hoewel ze resources op een vergelijkbare manier isoleren en toewijzen, zijn containers meestal draagbaarder, efficiënter en veiliger.
 
-Docker Compose
+## Docker Compose
 [Docker Compose](https://docs.docker.com/compose/) is een tool dat is ontworpen om meerdere containers als een enkele dienst te draaien. Als je applicatie zowel [NGINX](https://kinsta.com/nl/kennisbank/wat-is-nginx/) als [MySQL](https://kinsta.com/nl/kennisbank/wat-is-mysql/) nodig heeft, kun je met Docker Compose één bestand maken dat beide containers start. Hierdoor hoef je niet elke container afzonderlijk te starten.
 
 Hier zijn de drie basisstappen bij het gebruik van Docker Compose:
@@ -33,7 +35,7 @@ In wezen zorgt Docker Compose ervoor dat meerdere containers geïsoleerd kunnen 
 
 Compose kan je bijvoorbeeld helpen om de dienstafhankelijkheden van je applicatie, zoals databases, caches of [web service API’s](https://kinsta.com/nl/blog/performance-api/), aan te maken en te configureren.
 
-Dockerfile
+## Dockerfile
 Een Dockerfile is een tekstdocument met instructies voor het bouwen van Docker images. Door dit bestand te lezen zal Docker automatisch nieuwe images bouwen.
 
 Het commando docker build maakt een image van een Dockerfile en een context. Deze context is een verzameling bestanden die in een opgegeven pad of [URL](https://kinsta.com/nl/kennisbank/wat-is-een-url/) ligt.
@@ -51,29 +53,29 @@ Dan zal de Docker daemon een validatie van het Dockerbestand uitvoeren. Als er e
 
 Docker commands list:
 
-from Docker cheat sheet
+van Docker cheat sheet
 
 
 Docker ps = lijst van active containers
 Docker ps -a = lijst van alle containers 
 ## image 
-Docker image list = list all images
-Build an Image from a Dockerfile
+Docker image list = lijst van alle images
+Bouw een Image van een Dockerfile
 docker build -t <image_name>
 Build an Image from a Dockerfile without the cache
 docker build -t <image_name> . –no-cache
 List local images
 docker images
-Delete an Image
+Delete een Image
 docker rmi <image_name>
-Remove all unused images
+Delete al de ongebruikte images
 docker image prune
 
 General 
 
-Start the docker daemon
+Start  docker daemon
 docker -d
-Get help with Docker. Can also use –help on all subcommands
+Voor hulp bij docker en al de sub commando's
 docker --help
 Display system-wide information
 docker inf
