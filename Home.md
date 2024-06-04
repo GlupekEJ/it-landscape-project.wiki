@@ -3,6 +3,11 @@
 Docker is een computerprogramma waarmee je heel vlug applicaties kunt bouwen, testen en deployen.
 Het is makkelijk schaalbaar en heel betrouwbaar.
  Docker wordt gebruikt om softwarepakketten uit te voeren die 'containers' worden genoemd.
+Met Docker gaan je applicaties overal op de zelfde manier runnen, waardoor het niet uitmaakt op welk systeem je het gaat runnen , het is system agnostic.
+
+## Geschiedenis
+De initiële open-source release van Docker was in Maart 2013, door Solomon Hykes.
+
 
 ## Docker image
 Een Docker image is een uitvoerbaar pakket software dat alle broncode, dependencies en tools bevat die nodig zijn om een applicatie te draaien. Images zijn alleen-lezen templates die instructies geven voor het maken van een container.
@@ -14,31 +19,14 @@ In een image zijn er meerdere gestapelde lagen. Als je bijvoorbeeld een webserve
 Bij het maken van een Docker image kun je het beste de meest variabele lagen hoger in de stack plaatsen. Als je dan een verandering moet aanbrengen, hoef je niet de hele image opnieuw te bouwen.
 
 ## Docker container
-Zoals we eerder bespraken, zijn containers vitale onderdelen van Docker. Eenvoudig gezegd is een Docker container een geïsoleerde ruimte voor een applicatie om te draaien zonder de rest van het systeem te beïnvloeden. Deze eenheid van software verpakt alle code en dependencies, zodat die gemakkelijk van de ene applicatie naar de andere kan worden overgezet.
+
 
 Hier zijn enkele voordelen van het gebruik van Docker containers:
 
-Standaard: Hoewel containers al tientallen jaren bestaan, heeft Docker de industriestandaard voor het gebruik ervan gecreëerd. Docker containers zijn ongelooflijk draagbaar en gemakkelijk te gebruiken.
-Lichtgewicht: Omdat containers de kernel van het OS delen, heb je niet voor elke applicatie een ander OS nodig. Daardoor kan je app efficiënter draaien en server- en licentiekosten verlagen.
-Veilig: In tegenstelling tot VM’s isoleren containers applicaties, waardoor ze [veiliger](https://kinsta.com/nl/blog/website-beveiligingscheck/) zijn. Met Docker hebben je containers standaard isolatiemogelijkheden.
-Uiteindelijk bieden Docker containers meer voordelen dan VM’s. Hoewel ze resources op een vergelijkbare manier isoleren en toewijzen, zijn containers meestal draagbaarder, efficiënter en veiliger.
+
 
 ## Docker Compose
-[Docker Compose](https://docs.docker.com/compose/) is een tool dat is ontworpen om meerdere containers als een enkele dienst te draaien. Als je applicatie zowel [NGINX](https://kinsta.com/nl/kennisbank/wat-is-nginx/) als [MySQL](https://kinsta.com/nl/kennisbank/wat-is-mysql/) nodig heeft, kun je met Docker Compose één bestand maken dat beide containers start. Hierdoor hoef je niet elke container afzonderlijk te starten.
-
-Hier zijn de drie basisstappen bij het gebruik van Docker Compose:
-
-Maak een Dockerfile om de omgeving van de applicatie te definiëren, zodat die gereproduceerd kan worden.
-Definieer elk van de diensten van je applicatie in een docker-compose.yml bestand zodat ze in een geïsoleerde omgeving kunnen draaien.
-Gebruik het Docker Compose commando om je applicatie te starten en te draaien.
-In wezen zorgt Docker Compose ervoor dat meerdere containers geïsoleerd kunnen draaien. Ze kunnen echter met elkaar communiceren als dat nodig is.
-
-Compose kan je bijvoorbeeld helpen om de dienstafhankelijkheden van je applicatie, zoals databases, caches of [web service API’s](https://kinsta.com/nl/blog/performance-api/), aan te maken en te configureren.
-
-## Dockerfile
-Een Dockerfile is een tekstdocument met instructies voor het bouwen van Docker images. Door dit bestand te lezen zal Docker automatisch nieuwe images bouwen.
-
-Het commando docker build maakt een image van een Dockerfile en een context. Deze context is een verzameling bestanden die in een opgegeven pad of [URL](https://kinsta.com/nl/kennisbank/wat-is-een-url/) ligt.
+Met Docker Compose kun je multi-container applicaties runnen, waardoor het een heel handige manier is om sites op te zetten, door een command in te geven maak en start je al de services in je configuration file. 
 
 Voer eerst het volgende commando in:
 
