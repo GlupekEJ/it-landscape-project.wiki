@@ -10,7 +10,18 @@ Set up drupal with msql database using docker
 yt 
 [Drupal installatie met Docker](https://www.youtube.com/watch?v=33K78rUWX0o&t=116s&ab_channel=D4Drupal)
 
-docker run --name some-mysql -e MYSQL_ROOT_PASSWORD=my-secret-pw -d mysql:latest
+De eerste stap is het opzetten van de mysql database .
+Hiervoor gaan we in de dockerhub opzoek naar mysql en selecteren we de tag latest
+command
+docker run -d --name some-mysql -e MYSQL_ROOT_PASSWORD=my-secret-pw -d mysql:latest
+
+Als je nog geen image hebt voor mysql dan gaat deze binnen(pull) gepakt worden
+de container wordt opgestart en nu kunnen we drupal gaan opstarten.
+Op de dockerhub gaan we drupal zoeken en selecteren.
+
+We gaan bij Supported tags and respective Dockerfile links de link die we nodig hebben kunnen vinden.
+
+Hier gaan we met ctrl+f zoeken naar latest
 
 docker run -d --name drupalcontainer -p 8080:80 --link test-mysql -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=my-secret_pw drupal:latest
 
