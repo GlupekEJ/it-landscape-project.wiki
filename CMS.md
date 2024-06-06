@@ -6,12 +6,17 @@ Search engine optimisation metadata en omschrijvingen xml sitemap gemakkelijk in
 
 XML sitemap structuur zodat browser weet waar hij moet zijn.
 
+## Waarom Drupal
+Ik heb Drupal gekozen omdat ik al ervaring heb met Wordpress en zo een nieuw CMS kan leren kennen.
+
 Set up drupal with msql database using docker
 yt 
 [Drupal installatie met Docker](https://www.youtube.com/watch?v=33K78rUWX0o&t=116s&ab_channel=D4Drupal)
 
 De eerste stap is het opzetten van de mysql database .
+
 Hiervoor gaan we in de [Dockerhub](https://hub.docker.com/) opzoek naar mysql en selecteren we de tag latest
+
 ![Schermafbeelding 2024-06-05 155840](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/2eeab5a0-0a98-4f65-82fd-0699f8aa40d5)
 ![Schermafbeelding 2024-06-05 155927](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/5348510d-becb-46af-810a-bdbfe1debb33)
 
@@ -22,7 +27,7 @@ docker run -d --name some-mysql -e MYSQL_ROOT_PASSWORD=my-secret-pw -d mysql:lat
 
 
 Als je nog geen image hebt voor mysql dan gaat deze binnen(pull) gepakt worden
-de container wordt opgestart en nu kunnen we drupal gaan opstarten.
+De container wordt opgestart en nu kunnen we drupal gaan opstarten.
 Op de dockerhub gaan we drupal zoeken en selecteren.
 ![Schermafbeelding 2024-06-05 160635](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/f961d18b-25c3-4f8a-9985-9f9f8b0abea0)
 Hier selecteren we de link [Github Drupal]( "Supported tags and respective Dockerfile links" at https://github.com/docker-library/docs/tree/master/drupal/README.md⁠)
