@@ -73,5 +73,16 @@ Link tussen data zodat we ze in verschillende documenten kunnen gebruiken door h
 $in waar het in een array voorkomt en $nin waar het niet voorkomt
 
 
+## MongoDB met Docker Compose
+Maak een map aan 
+In het voorbeeld gaan we de map mongo-compose aanmaken
+
+Open de map in een editor, wij gebruiken visual studio code
+Maak een nieuwe file aan 
+![Schermafbeelding 2024-06-06 183407](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/7ad0f47d-3db2-4b4f-ab3f-83d04c1b9f99)
+
+Geef het de naam docker-compose.yml
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/796403c2-db8b-412e-a0ee-41b989abb829)
+
 
 
