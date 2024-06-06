@@ -116,6 +116,87 @@ En bij de volumes zien we dat er een volume is gemaakt met als prefix de naam va
 
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/163c077f-5bc8-4e46-8957-b887a9354f0a)
 
+We kunnen met MongoDB for VS Code gaan connecteren
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/e7552226-a892-40e3-bb9a-a38f366d061a)
+Als je bij de connections de localhost met de port die we hebben gekozen probeert uit te vouwen gaat het de verbinding maken
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/e301ba89-b711-4fa7-8bdc-b4181aa8f1e5)
+
+Hier moeten we rechter muisclick doen en edit connection kiezen.
+![Schermafbeelding 2024-06-06 200049](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/ae15ee56-b8f0-4290-932c-b190b4c04e1c)
+
+Dan selecteren we de open form optie
+
+![Schermafbeelding 2024-06-06 200128](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/b87dca1e-6a7b-4739-8371-db84326ab13c)
+
+We krijgen dit te zien 
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/2eb1a510-80f8-46d7-94e3-028b176378ab)
+
+We selecteren nu  Authentication en geven de naam en password in die we in de compose file gebruikt hebben
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/6a4e9bda-57db-4791-9465-4c72ce4e354c)
+ 
+Als we op uitvouwen clicken dan zien we de databases zien.
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/8169e3a8-4e88-47e6-acba-557de26c499e)
+
+
+Nu kunnen we een database toevoegen als we willen door op localhost een rechter muisclick te doen 
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/f2b9065e-252c-4f12-85e7-9e12174ecc10)
+
+Dit maakt voor ons een .js file 
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/56c2d290-3f8d-45e5-a4cd-f09cf75a0867)
+
+Kies de naam van de database en collection. Verander collection naar collectionName
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/f65b90d7-338b-4009-a69c-005f3b068d6a)
+
+
+Verander  db.createCollection(collection) naar const collection = db.createCollection(collectionName);
+Maak een student array aan.
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/3219f0b6-9cdb-44be-ad12-2f2f0b20ac5f)
+
+
+
+Insert de studenten en doe een .find() om te zien of ze zijn toegevoegd.
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/d9949837-1845-4d7b-8e02-c7925c028251)
+
+Druk op de play knop om de code te runnen
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/c1f7af1a-02c4-4ccc-94b8-c2d2168bc5bf)
+
+
+
+
+We krijgen een pop-up waar we ja op antwoorden.
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/67992b5c-d0ee-48aa-ad94-9b619f7d95c6)
+
+
+En we krijgen het resultaat van de find te zien.
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/a69c7496-7e79-4a32-beec-0c9a36af5571)
+
+En we dien ook dat de database is aangemaakt 
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/be14dea1-f38e-4e1a-b9c3-7e8950b43285)
+
+Als we in de database bij collections view documents kiezen dan zien we de lijst met studenten die juist is aangemaakt.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
