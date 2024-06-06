@@ -84,5 +84,35 @@ Maak een nieuwe file aan
 Geef het de naam docker-compose.yml
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/796403c2-db8b-412e-a0ee-41b989abb829)
 
+In deze file gaan we alles wat we nodig hebben zetten
+
+We beginnen met de versie van docker-compose die we willen gebruiken
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/eca8308f-c8ca-442d-b007-a8ce5fa24aaf)
+
+Dan de services, alles wat we hier zetten gaat runnen als een container wanneer we de docker compose up command uitvoeren.
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/ce2c0378-c1b0-4888-92e8-9f03767c7d4d)
+
+We kiezen voor image : mongo:4.4 omdat 5+ niet op alle toestellen werkt , je kan altijd testen of het voor u wel werkt
+
+We moeten de volumes setup doen in de top level 
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/365da15f-d941-449b-ad44-85bbe89c1e97)
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/eb4c7a03-7899-4957-a6a3-e74927ce1920)
+
+Dan moeten bepalen dat de image de volume gaat gebruiken.
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/76eb9c35-2adc-4a78-a2a9-d0a6e44f1555)
+
+Zorg dat - mongodata:/data/db niet op de lijn van volumes: staat. En vergeet zeker de spatie tussen - en m niet, zonder spatie gaat het niet werken en kan het zijn dat de editor volumes: -mongodata:/data/db op de zelfde lijn gaat zetten, waardoor het fout gaat lopen.
+
+Nu de yml file klaar is kunnen we de command uitvoeren. Dit kan alleen in de juiste map, dus zorg ervoor dat je in de terminal in de map zit waar de docker-compose.yml file staat.
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/d79565b3-f83e-454f-a1f5-451cfad58151)
+
+Als we nu in Docker Desktop gaan kijken zien we dit 
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/7328a485-51aa-49f1-9ed0-2796736b6343)
+
+
+
 
 
