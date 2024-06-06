@@ -181,7 +181,7 @@ En we krijgen het resultaat van de find te zien.
 
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/a69c7496-7e79-4a32-beec-0c9a36af5571)
 
-En we dien ook dat de database is aangemaakt 
+En we zien ook dat de database is aangemaakt 
 
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/be14dea1-f38e-4e1a-b9c3-7e8950b43285)
 
