@@ -75,6 +75,36 @@ Doe de configuratie van de site. Je kan als mail een dummy mail gebruiken
 Site is klaar om bewerkt te worden
 ![Schermopname (84)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/ec93db92-2ff9-4739-958b-7ef277617dba)
 
+![Schermafbeelding 2024-06-05 164859](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/092e5a6c-0d57-4d66-8bf2-8393290200f3)
+
+![Schermafbeelding 2024-06-05 164914](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/9361703b-21d5-40f5-8052-9ef3643420ea)
+
+Bij structure ga je naar content types
+![Schermafbeelding 2024-06-06 101649](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/649692a6-4e80-40da-9555-d3ba4393a840)
+
+Hier kan je een type toevoegen met naar CV
+
+![Schermafbeelding 2024-06-06 101909](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/ad244b0c-37c1-4418-8ce6-c78a14fa5f0c)
+
+
+![Schermafbeelding 2024-06-06 101928](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/6511fe13-e4c7-4afd-9820-7e2cb3be87be)
+
+
+![Schermafbeelding 2024-06-06 101947](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/fc90308d-8c19-457f-a239-0b18e298d2fb)
+
+
+Dan kun je beginnen met de content te schrijven
+![Schermafbeelding 2024-06-06 103554](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/bff91c9e-69ae-4d56-9ca5-83502d8998b1)
+
+Nu kan je nog verder werken en toevoegen wat je nog nodig hebt
+
+![Schermafbeelding 2024-06-06 105048](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/b7ff2922-f079-420c-bf58-0b645f252d23)
+
+
+
+
+
+
 
 
 CMS types
