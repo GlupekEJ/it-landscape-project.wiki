@@ -108,9 +108,14 @@ Nu de yml file klaar is kunnen we de command uitvoeren. Dit kan alleen in de jui
 
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/d79565b3-f83e-454f-a1f5-451cfad58151)
 
-Als we nu in Docker Desktop gaan kijken zien we dit 
+Als we nu in Docker Desktop gaan kijken zien we dit bij de containers
 
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/7328a485-51aa-49f1-9ed0-2796736b6343)
+
+En bij de volumes zien we dat er een volume is gemaakt met als prefix de naam van onze folder
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/163c077f-5bc8-4e46-8957-b887a9354f0a)
+
 
 
 
