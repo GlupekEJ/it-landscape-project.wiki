@@ -91,6 +91,7 @@ We beginnen met de versie van docker-compose die we willen gebruiken
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/eca8308f-c8ca-442d-b007-a8ce5fa24aaf)
 
 Dan de services, alles wat we hier zetten gaat runnen als een container wanneer we de docker compose up command uitvoeren.
+
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/ce2c0378-c1b0-4888-92e8-9f03767c7d4d)
 
 We kiezen voor image : mongo:4.4 omdat 5+ niet op alle toestellen werkt , je kan altijd testen of het voor u wel werkt
@@ -120,11 +121,13 @@ En bij de volumes zien we dat er een volume is gemaakt met als prefix de naam va
 We kunnen met MongoDB for VS Code gaan connecteren
 
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/e7552226-a892-40e3-bb9a-a38f366d061a)
+
 Als je bij de connections de localhost met de port die we hebben gekozen probeert uit te vouwen gaat het de verbinding maken
 
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/e301ba89-b711-4fa7-8bdc-b4181aa8f1e5)
 
 Hier moeten we rechter muisclick doen en edit connection kiezen.
+
 ![Schermafbeelding 2024-06-06 200049](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/ae15ee56-b8f0-4290-932c-b190b4c04e1c)
 
 Dan selecteren we de open form optie
@@ -140,6 +143,7 @@ We selecteren nu  Authentication en geven de naam en password in die we in de co
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/6a4e9bda-57db-4791-9465-4c72ce4e354c)
  
 Als we op uitvouwen clicken dan zien we de databases zien.
+
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/8169e3a8-4e88-47e6-acba-557de26c499e)
 
 
@@ -168,6 +172,7 @@ Insert de studenten en doe een .find() om te zien of ze zijn toegevoegd.
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/d9949837-1845-4d7b-8e02-c7925c028251)
 
 Druk op de play knop om de code te runnen
+
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/c1f7af1a-02c4-4ccc-94b8-c2d2168bc5bf)
 
 
