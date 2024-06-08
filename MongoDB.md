@@ -87,6 +87,7 @@ Geef het de naam docker-compose.yml
 In deze file gaan we alles wat we nodig hebben zetten
 
 We beginnen met de versie van docker-compose die we willen gebruiken
+
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/eca8308f-c8ca-442d-b007-a8ce5fa24aaf)
 
 Dan de services, alles wat we hier zetten gaat runnen als een container wanneer we de docker compose up command uitvoeren.
