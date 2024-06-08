@@ -97,7 +97,9 @@ Dan de services, alles wat we hier zetten gaat runnen als een container wanneer 
 We kiezen voor image : mongo:4.4 omdat 5+ niet op alle toestellen werkt , je kan altijd testen of het voor u wel werkt
 
 We moeten de volumes setup doen in de top level 
+
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/365da15f-d941-449b-ad44-85bbe89c1e97)
+
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/eb4c7a03-7899-4957-a6a3-e74927ce1920)
 
 Dan moeten bepalen dat de image de volume gaat gebruiken.
