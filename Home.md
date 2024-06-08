@@ -65,6 +65,10 @@ Natuurlijk kiezen we voor een dark mode
 ## Dockerfile
 
 
+### Voorbeeld Dockerfile
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/a81631d8-0761-4a07-8284-25b05a61ee5c)
+
+
 ## Docker image
 Een Docker image is een uitvoerbaar pakket software dat alle broncode, dependencies en tools bevat die nodig zijn om een applicatie te draaien. Images zijn read-only templates die instructies geven voor het maken van een container.
 
@@ -83,6 +87,12 @@ Hier zijn enkele voordelen van het gebruik van Docker containers:
 
 ## Docker Compose
 Met Docker Compose kun je multi-container applicaties runnen, waardoor het een heel handige manier is om sites op te zetten, door een command in te geven maak en start je al de services in je configuration file. 
+
+Voorbeeld docker-compose.yml
+
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/cc2e3c42-ac9f-4fed-a13a-2fb359dab1ea)
+
+Je kan dit ook uitvoeren zonder bij MongoDB de versie te zetten, ik moet dit doen omdat hogere versies niet werken op mijn systeem.
 
 Voer eerst het volgende commando in:
 
