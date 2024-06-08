@@ -100,6 +100,22 @@ Nu kan je nog verder werken en toevoegen wat je nog nodig hebt
 
 ![Schermafbeelding 2024-06-06 105048](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/b7ff2922-f079-420c-bf58-0b645f252d23)
 
+![Schermafbeelding 2024-06-06 105106](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/9df679d7-60f5-412e-99f7-632afb2452cd)
+
+![Schermafbeelding 2024-06-06 105802](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/062cbef5-060c-4464-9a5a-089f7cc020a5)
+
+
+Je kan je cv ook uploaden 
+
+![Schermafbeelding 2024-06-06 105613](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/451673c0-8fe2-427d-9fa6-88c4fb68da1e)
+
+![Schermafbeelding 2024-06-06 105353](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/219ef5a0-7997-4cd6-907d-6de1f79590eb)
+![Schermafbeelding 2024-06-06 105433](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/b8a84652-11ca-42d0-910c-e1f191f61b15)
+![Schermafbeelding 2024-06-06 105802](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/062cbef5-060c-4464-9a5a-089f7cc020a5)
+
+Of een foto
+![Schermafbeelding 2024-06-06 110401](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/6b56509b-7184-41c3-a10c-534bc8dcd3f4)
+
 
 
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/3db8ae30-51ea-4079-b18b-d52396558bae)
