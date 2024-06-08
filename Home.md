@@ -6,6 +6,10 @@ Het is makkelijk schaalbaar, snel en heel betrouwbaar.
 Met Docker gaan je applicaties overal op de zelfde manier runnen, waardoor het niet uitmaakt op welk systeem je het gaat runnen , het is system agnostic.
 In tegenstelling tot Virtual Machines gaat het geen hardware virtualiseren, maar gaan de containers het besturingssysteem virtualiseren.
 
+Applicaties die op de Docker engine draaien, gebruiken het zelfde host operatie systeem kernel en gebruiken dynamic resource allocation.
+
+Docker draait een deamon process waardoor we OS level virtualizatie hebben, iedereen kan dit gebruiken door docker desktop te installeren, hierdoor kan je software maken zonder dat je grote veranderingen moet doen aan je eigen (lokale) systeem.
+
 ## Geschiedenis
 De initiële open-source release van Docker was in Maart 2013, door Solomon Hykes.
 Sinds de release van Docker 1.0 in 2014 heeft Docker het gebruik van containers(bestaan al sinds 1979) gestandaardiseerd voor individuele ontwikkelaars en bedrijven. Docker heeft meer dan 13 miljoen gebruikers, waaronder grote bedrijven als Netflix, Target, AT&T en Adobe.
@@ -63,7 +67,8 @@ Natuurlijk kiezen we voor een dark mode
 
 
 ## Dockerfile
-
+Het is de blauwdruk van de blauwdruk. Het vertelt hoe de omgeving waarin je app draait geconfigureerd moet worden.
+Je kunt een dockerfile gebruiken om een image aan te maken.
 
 ### Voorbeeld Dockerfile
 ![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/a81631d8-0761-4a07-8284-25b05a61ee5c)
@@ -79,11 +84,20 @@ Een image bevat meerdere opgestapelde lagen(layers). Voor het opzetten van een w
 Als je een Docker image maakt kun je  best de lagen waar meer aan verandert kan worden hoger in de stack plaatsen. Zo moet je bij een verandering niet de hele image opnieuw te bouwen
 
 ## Docker container
+Een container is een geïsoleerd pakket dat je code gaat runnen en dat in theorie oneindig schaalbaar is in de cloud.
+Ze zijn **stateless** dus wanneer je ze stopt gaat alle data verloren, waardoor ze heel draagbaar zijn, ze kunnen op alle grote Cloud platformen draaien zonder vendor Lock-in.
+Een container is eigenlijk een micro computer met zijn eigen:
+* OS
+* CPU
+* Memory
+* Network
+Die allemaal geïsoleerd draaien waardoor ze veiliger, lichtgewicht en snel zijn
 
+Ter herhaling enkele voordelen van het gebruik van Docker containers:
 
-Hier zijn enkele voordelen van het gebruik van Docker containers:
-
-
+* Docker containers zijn ongelooflijk draagbaar en gemakkelijk te gebruiken
+* Je app kan efficiënter draaien met minder server- en licentiekosten. Dit omdat ze de kernel van het OS delen, en dus niet voor elke applicatie een ander OS nodig hebt
+* Ze zijn veel veiliger dan VM's omdat ze applicaties isoleren
 
 ## Docker Compose
 Met Docker Compose kun je multi-container applicaties runnen, waardoor het een heel handige manier is om sites op te zetten, door een command in te geven maak en start je al de services in je configuration file. 
