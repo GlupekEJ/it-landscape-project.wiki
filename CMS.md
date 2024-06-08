@@ -102,6 +102,11 @@ Nu kan je nog verder werken en toevoegen wat je nog nodig hebt
 
 
 
+![image](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/3db8ae30-51ea-4079-b18b-d52396558bae)
+
+
+
+
 
 
 
