@@ -1,22 +1,78 @@
 # Welcome to the it-landscape-project wiki!
 ##  Wat is docker
 Docker is een computerprogramma waarmee je heel vlug applicaties kunt bouwen, testen en deployen.
-Het is makkelijk schaalbaar en heel betrouwbaar.
+Het is makkelijk schaalbaar, snel en heel betrouwbaar.
  Docker wordt gebruikt om softwarepakketten uit te voeren die 'containers' worden genoemd.
 Met Docker gaan je applicaties overal op de zelfde manier runnen, waardoor het niet uitmaakt op welk systeem je het gaat runnen , het is system agnostic.
+In tegenstelling tot Virtual Machines gaat het geen hardware virtualiseren, maar gaan de containers het besturingssysteem virtualiseren.
 
 ## Geschiedenis
 De initiële open-source release van Docker was in Maart 2013, door Solomon Hykes.
+Sinds de release van Docker 1.0 in 2014 heeft Docker het gebruik van containers(bestaan al sinds 1979) gestandaardiseerd voor individuele ontwikkelaars en bedrijven. Docker heeft meer dan 13 miljoen gebruikers, waaronder grote bedrijven als Netflix, Target, AT&T en Adobe.
+![Grafiek Docker gebruik(bron datadog) ](https://imgix.datadoghq.com/img/docker-2018-1-final.png?ch=Width,DPR,Save-Data&fm=png&auto=format&fit=max)
+
+Deze data is laatst geupdate in Juni 2018, maar toont wel aan dat het steeds meer wordt gebruikt.
+
+## Docker Desktop installatie
+Ga naar [Docker Desktop](https://www.docker.com/products/docker-desktop ) en kies je Operating System
+![Schermafbeelding 2024-06-08 203135](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/70611c76-d6e8-496c-96ee-10c3bba68483)
+
+Druk op de knop Download for Windows(of andere geselecteerde OS) en kies bij de pop-up keep.
+![Screenshot (2434)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/276e25bc-1b85-4634-b964-322d206d3656)
+![Screenshot (2435)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/ceff5d41-37cd-4eab-9431-dde406f36002)
+
+Als de download gedaan is kies je open file
+![Screenshot (2436)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/e426822a-7189-4522-80e3-6c6eae27f3fd)
+
+Bevestig door op run te clicken
+![Screenshot (2437)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/fa3db426-e5c0-4455-8e93-aa168b000957)
+
+De installatie gaat nu beginnen
+
+![Screenshot (2438)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/e0d8be59-2f19-4050-bd87-0f792414d9f3)
+
+Als je Docker desktop al op je systeem hebt staan krijg je de vraag of je uw oude versie wilt laten vervangen door de nieuwe versie. Kies hier ja.
+
+![Screenshot (2439)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/cbbd7e87-018d-45bb-a560-4085be0ec920)
+![Screenshot (2440)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/d33f641a-2a68-48dd-9f4e-0f353e5bf702)
+
+Als de installatie gedaan is druk je op close(sluiten) and restart(opnieuw opstarten) om windows opnieuw op te starten.
+
+![Screenshot (2441)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/57f13ac1-e419-4063-b00c-3f3ecb84053d)
+
+Docker desktop opstarten
+
+Nu moet je op aanvaarden clicken. 
+![Screenshot (2442)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/7ecfc910-a036-40ff-aaeb-ed94145521a9)
+
+ Nu zijn we aan de laatste stap van de set up, we kiezen hier voor de aanbevolen configuratie.
+
+![Screenshot (2443)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/3cbddc92-7efe-44d3-81b4-fe13a78fc1c1)
+
+
+Nu gaat de docker engine opstarten en kan je met docker beginnen werken
+![Screenshot (2444)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/6645d680-6139-4ef7-8521-13e709d3dedb)
+
+![Screenshot (2445)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/d541fafe-bc2d-4028-8833-8d9480ee6272)
+
+Je kan nu bij de instellingen (tandwiel icoon) je voorkeuren zoals dark mode gaan kiezen
+![Screenshot (2446)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/3d038761-f606-4bdd-a97e-7723f7584790)
+
+Natuurlijk kiezen we voor een dark mode
+![Screenshot (2447)](https://github.com/GlupekEJ/it-landscape-project/assets/160125820/416b189b-6d38-4e1a-a364-bc6e9f8d0442)
+
+
+## Dockerfile
 
 
 ## Docker image
-Een Docker image is een uitvoerbaar pakket software dat alle broncode, dependencies en tools bevat die nodig zijn om een applicatie te draaien. Images zijn alleen-lezen templates die instructies geven voor het maken van een container.
+Een Docker image is een uitvoerbaar pakket software dat alle broncode, dependencies en tools bevat die nodig zijn om een applicatie te draaien. Images zijn read-only templates die instructies geven voor het maken van een container.
 
 Je kunt Docker images beter begrijpen door ze te zien als blauwdrukken. Ze bevatten snapshots van wat een container zal bevatten als hij draait.
 
-In een image zijn er meerdere gestapelde lagen. Als je bijvoorbeeld een webserver image wilt bouwen, kun je eerst [Ubuntu Linux](https://kinsta.com/knowledgebase/check-ubuntu-version/) opnemen. Vervolgens kun je er een laag Apache en [PHP codering](https://kinsta.com/nl/blog/php-testtools/) overheen leggen.
+Een image bevat meerdere opgestapelde lagen(layers). Voor het opzetten van een webserver kan je bijvoorbeeld, eerst [Ubuntu Linux](https://kinsta.com/knowledgebase/check-ubuntu-version/) opnemen. Om er dan nog een laag Apache en [PHP codering](https://kinsta.com/nl/blog/php-testtools/) over te leggen.
 
-Bij het maken van een Docker image kun je het beste de meest variabele lagen hoger in de stack plaatsen. Als je dan een verandering moet aanbrengen, hoef je niet de hele image opnieuw te bouwen.
+Als je een Docker image maakt kun je  best de lagen waar meer aan verandert kan worden hoger in de stack plaatsen. Zo moet je bij een verandering niet de hele image opnieuw te bouwen
 
 ## Docker container
 
